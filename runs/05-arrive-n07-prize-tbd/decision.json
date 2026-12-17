@@ -1,0 +1,9 @@
+{
+  "status": "VERIFIED",
+  "decision": "HOLD",
+  "requested_decision": "HOLD",
+  "reason": "상금이 미정이라 기대값 판단이 서지 않는다",
+  "evidence_quote": "- 대상·최우수상·우수상 각 1팀",
+  "notice_id": "n07-langchain",
+  "recorded_at": "2026-12-17T11:00:00+09:00"
+}

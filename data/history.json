@@ -1,0 +1,65 @@
+{
+  "note": "과거 제출·진행 이력. 중복 판정의 기준 데이터이며, 각 항목은 실제로 제출했거나 제작한 작품이다.",
+  "entries": [
+    {
+      "id": "no-96",
+      "title": "데이콘 월간 해커톤: HUMAN IN THE LOOP",
+      "organizer": "데이콘",
+      "edition": "2027-01",
+      "submitted_at": "2026-12-13",
+      "status": "제출 완료",
+      "work": "룰체크(RULE CHECK) 기획서",
+      "aliases": ["월간 해커톤 HUMAN IN THE LOOP", "데이콘 월간 해커톤"]
+    },
+    {
+      "id": "no-95",
+      "title": "ZENprep 2027 Global Challenge",
+      "organizer": "ZENprep Education",
+      "edition": "2027",
+      "submitted_at": "2026-12-15",
+      "status": "제출 완료",
+      "work": "접수번호 ZC27-VXFMXF",
+      "aliases": ["ZENprep 2027", "젠프렙 챌린지"]
+    },
+    {
+      "id": "no-73",
+      "title": "광주 동구 4K 영상 공모전",
+      "organizer": "광주 동구청",
+      "edition": "2026",
+      "submitted_at": "2026-12-15",
+      "status": "제출 완료",
+      "work": "4K 영상 253MB",
+      "aliases": ["광주 동구 영상"]
+    },
+    {
+      "id": "no-88",
+      "title": "화이트샌즈 글로벌 서포터즈",
+      "organizer": "화이트샌즈",
+      "edition": "2027",
+      "submitted_at": "2026-12-15",
+      "status": "제출 완료",
+      "work": "지원서",
+      "aliases": ["화이트샌즈 서포터즈"]
+    },
+    {
+      "id": "no-114",
+      "title": "CUBE 2027 챌린지",
+      "organizer": "CUBE",
+      "edition": "2027",
+      "submitted_at": "2026-12-16",
+      "status": "제출 완료",
+      "work": "챌린지 03 보고서",
+      "aliases": ["CUBE 2027"]
+    },
+    {
+      "id": "no-101",
+      "title": "Arbiter Hacks V1",
+      "organizer": "Arbiter × Devpost",
+      "edition": "V1",
+      "submitted_at": "2026-12-13",
+      "status": "제작 완료·미제출",
+      "work": "CleanSort 분리배출 코치",
+      "aliases": ["CleanSort", "Arbiter Hacks"]
+    }
+  ]
+}

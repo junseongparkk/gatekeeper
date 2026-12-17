@@ -1,0 +1,40 @@
+{
+  "name": "박준성",
+  "name_en": "Junseong Park",
+  "born": "2001-11-29",
+  "status": "graduated",
+  "graduated_at": "2026-08-22",
+  "school": "고려대학교 세종캠퍼스",
+  "major": "융합경영학부 디지털경영전공",
+  "residence": "경상남도 창원시 의창구",
+  "contact": {
+    "email": "wnstjd3992@naver.com",
+    "phone_masked": "010-****-3991"
+  },
+  "languages": [
+    "한국어 (모국어)",
+    "영어 (업무 가능)"
+  ],
+  "goals": [
+    "국제기구·국제무역기구 커리어로 이어지는 활동",
+    "이력서에 수상·활동으로 남는 것",
+    "데이터분석 실전 경험"
+  ],
+  "preferences": {
+    "free_only": true,
+    "min_prize_krw": 300000,
+    "team_allowed": false,
+    "live_presentation_allowed": false,
+    "domestic_first": true,
+    "max_hours_per_work": 12
+  },
+  "capacity": {
+    "parallel_slots": 4,
+    "active_works": [
+      "520호 대선 데이터 분석 컴피티션",
+      "653호 뉴스톤 영상"
+    ]
+  },
+  "affiliation_en": "B.B.A. in Digital Management, Korea University (Class of 2026)",
+  "credit_line_en": "Junseong Park · B.B.A. in Digital Management, Korea University (Class of 2026)"
+}

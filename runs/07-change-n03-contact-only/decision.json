@@ -1,0 +1,9 @@
+{
+  "status": "VERIFIED",
+  "decision": "SILENCE",
+  "requested_decision": "SILENCE",
+  "reason": "v1 → v2 판에서 바뀐 것은 문의처뿐이고 자격·마감·상금·제출물이 그대로라 개입할 이유가 없다",
+  "evidence_quote": "- 참가 접수: 2026-12-20 ~ 2027-01-30 18:00 (KST)",
+  "notice_id": "n03-moduidea-2027",
+  "recorded_at": "2026-12-17T11:00:00+09:00"
+}

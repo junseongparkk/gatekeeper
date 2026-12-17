@@ -1,0 +1,176 @@
+{
+  "version": "2026-12-17",
+  "source": "박준성 님이 2026-12-09~12-16에 직접 남긴 지시를 규칙으로 옮긴 것 (README '규칙의 출처' 참고)",
+  "rules": [
+    {
+      "id": "students_only",
+      "label": "학생·재학생 전용",
+      "kind": "exclude",
+      "decision": "SILENCE",
+      "why": "2026년 8월 졸업 — 학생 신분이 아니다",
+      "patterns": [
+        "재학생만",
+        "재학생 전용",
+        "재학생 및 휴학생",
+        "재학생·휴학생",
+        "대학(원)생만",
+        "대학생만",
+        "학부생만",
+        "대학원생만",
+        "students only",
+        "college students only",
+        "must be enrolled"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "team_required",
+      "label": "팀 구성 필수",
+      "kind": "exclude",
+      "decision": "SILENCE",
+      "why": "1인 단독 제작·제출만 한다 (2026-12-15 12:53 \"팀 필요한거는 ㄴㄴ\")",
+      "patterns": [
+        "팀 필수",
+        "팀을 구성",
+        "팀 단위로만",
+        "3인 이상",
+        "3~6인",
+        "2~6인",
+        "4~5인",
+        "팀당 2인",
+        "teams of 2",
+        "teams of 3"
+      ],
+      "exceptions": [
+        "개인 또는 팀",
+        "개인·팀",
+        "개인 혹은 팀",
+        "individuals and teams",
+        "1인 참가 가능"
+      ]
+    },
+    {
+      "id": "paid_entry",
+      "label": "참가비·출품료 있음",
+      "kind": "exclude",
+      "decision": "SILENCE",
+      "why": "무료 공모만 응모한다",
+      "patterns": [
+        "참가비",
+        "출품료",
+        "응모비",
+        "참가 금액",
+        "entry fee",
+        "registration fee"
+      ],
+      "exceptions": [
+        "무료",
+        "re:(?<!\\d)0원",
+        "re:(참가비|출품료|응모비)\\s*(는|은|이)?\\s*없",
+        "불요",
+        "미징수",
+        "free",
+        "no fee"
+      ]
+    },
+    {
+      "id": "professionals_only",
+      "label": "전문가·경력자 대상",
+      "kind": "hold",
+      "decision": "HOLD",
+      "why": "일반 성인 허용 여부가 원문에 명확하지 않다 — 사용자 판단이 필요",
+      "patterns": [
+        "전문가 대상",
+        "경력 3년 이상",
+        "경력자만",
+        "설계사무소",
+        "건축사 자격",
+        "professionals only"
+      ],
+      "exceptions": [
+        "누구나",
+        "일반인",
+        "제한 없음"
+      ]
+    },
+    {
+      "id": "hardware_required",
+      "label": "실물·장비 실적 요구",
+      "kind": "exclude",
+      "decision": "SILENCE",
+      "why": "보유 장비·실물 제작 실적이 없다",
+      "patterns": [
+        "실물 프로토타입",
+        "TRL 7",
+        "TRL 8",
+        "TRL 9",
+        "시제품 실물",
+        "hardware prototype"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "ai_forbidden",
+      "label": "AI 사용 금지",
+      "kind": "hold",
+      "decision": "HOLD",
+      "why": "AI 활용이 작품 제작의 전제라 금지 조항이 있으면 사용자 결정이 필요하다",
+      "patterns": [
+        "AI 사용 금지",
+        "인공지능 활용 불가",
+        "생성형 AI 작품 제외",
+        "AI-generated submissions are not accepted",
+        "AI 작성 금지"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "residence_limited",
+      "label": "거주지 제한",
+      "kind": "exclude",
+      "decision": "SILENCE",
+      "why": "경남 창원 거주 — 타 지역·타 국가 한정 공고는 대상이 아니다",
+      "patterns": [
+        "서울시민만",
+        "안양시민",
+        "경기도민만",
+        "일본 국내 거주",
+        "미국 시민",
+        "US residents only",
+        "영주권자"
+      ],
+      "exceptions": []
+    }
+  ],
+  "required_facts": [
+    {
+      "id": "deadline",
+      "label": "제출 마감 시각",
+      "on_missing": "HOLD",
+      "why": "마감을 원문에서 확인하지 못하면 일정에 넣을 수 없다"
+    },
+    {
+      "id": "eligibility",
+      "label": "참가 자격",
+      "on_missing": "HOLD",
+      "why": "자격 문구가 없으면 졸업자 참가 가능 여부를 단정하지 않는다"
+    },
+    {
+      "id": "prize",
+      "label": "상금·보상",
+      "on_missing": "HOLD",
+      "why": "상금 미정이면 기대값 판단이 서지 않는다 (2026-12-13 LangChain을 두 번 제외한 사유)"
+    },
+    {
+      "id": "official_source",
+      "label": "주최 공식 원문",
+      "on_missing": "HOLD",
+      "why": "집계 사이트에만 있는 공고는 허위·오류가 확인된 이력이 있다"
+    }
+  ],
+  "capacity": {
+    "min_hours_left": 48,
+    "on_too_close": "HOLD",
+    "why": "마감 48시간 미만이면 제작 가능성을 사용자와 확인한다"
+  }
+}

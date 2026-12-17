@@ -1,0 +1,16 @@
+{
+  "run_id": "08-tick-quiet",
+  "profile": "data/profile.json",
+  "event": "[event] kind=check_tick folder=data/notices",
+  "notice": null,
+  "version": null,
+  "started_at": "2026-12-17T11:00:00+09:00",
+  "model": "offline-policy",
+  "tool_calls": [],
+  "tool_count": 0,
+  "decision": null,
+  "approval": "none",
+  "approval_requests": [],
+  "final_message": "새로 도착한 공고가 없습니다. 조용히 대기합니다.",
+  "outputs": []
+}
