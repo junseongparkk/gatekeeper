@@ -132,7 +132,7 @@ class Video:
         d.text((90, 442), CREDIT, font=font(SANS, 18), fill=MUTED)
         d.text((90, 476), "Deep Agents · LangGraph 승인 인터레스트 · API 키 없이 재현 (66/66 PASS)",
                font=font(SANS, 18), fill=MUTED)
-        footer(d, False, "1 / 9")
+        footer(d, False, "1 / 10")
         self.emit(img, 6, "표지")
 
     def problem(self):
@@ -159,7 +159,7 @@ class Video:
                font=font(SANS, 19), fill=(40, 60, 90))
         d.text((770, 430), "10건 = 50~100분", font=font(SANS, 32), fill=(20, 60, 120))
         d.text((770, 480), "한 달이면 하루치 작업이 사라진다", font=font(SANS, 18), fill=(60, 80, 110))
-        footer(d, False, "2 / 9")
+        footer(d, False, "2 / 10")
         self.emit(img, 15, "문제")
 
     def user_card(self):
@@ -179,7 +179,7 @@ class Video:
             y += 100
         d.text((90, 600), "이 규칙이 코드가 아니라 data/rules.json에 있다 — 사람이 바뀌면 값만 바꾼다.",
                font=font(SANS, 19), fill=MUTED_DARK)
-        footer(d, True, "3 / 9")
+        footer(d, True, "3 / 10")
         self.emit(img, 10, "사용자")
 
     def run_scene(self, run_id: str, seconds: float, page: str, caption: str,
@@ -262,7 +262,7 @@ class Video:
             d.rounded_rectangle([100 + (i % 3) * 370, yy + (i // 3) * 70, 100 + (i % 3) * 370 + 330,
                                  yy + (i // 3) * 70 + 50], radius=10, fill=(232, 240, 251))
             d.text((118 + (i % 3) * 370, yy + (i // 3) * 70 + 14), f_, font=font(SANS, 18), fill=(20, 60, 120))
-        footer(d, False, "9 / 9")
+        footer(d, False, "10 / 10")
         self.emit(img, 12, "재현 검증")
 
 
@@ -274,19 +274,19 @@ def main() -> None:
     v.title()
     v.problem()
     v.user_card()
-    v.run_scene("01-arrive-n03-approve", 30, "4 / 9", "정상 작동 — 조건을 통과하면 결과물까지 만든다",
+    v.run_scene("01-arrive-n03-approve", 30, "4 / 10", "정상 작동 — 조건을 통과하면 결과물까지 만든다",
                 extra=[("ok", "outputs: 지원서-초안.md · 체크리스트.md · 제출-메일.txt · 일정-제안.json"),
                        ("dim", "(승인 후 complete — 승인 전에는 commit_action이 실행되지 않는다)")])
-    v.run_scene("03-arrive-n01-student-only", 16, "5 / 9", "두 번째 순간 ① — 조건이 안 맞으면 아무것도 만들지 않는다",
+    v.run_scene("03-arrive-n01-student-only", 16, "5 / 10", "두 번째 순간 ① — 조건이 안 맞으면 아무것도 만들지 않는다",
                 extra=[("dim", "outputs: (없음) — 결과물 파일 0개")])
-    v.run_scene("04-arrive-n04-duplicate", 15, "6 / 9", "두 번째 순간 ② — 이미 낸 대회는 조용히 넘긴다",
+    v.run_scene("04-arrive-n04-duplicate", 15, "6 / 10", "두 번째 순간 ② — 이미 낸 대회는 조용히 넘긴다",
                 extra=[("dim", "closest: ZENprep 2027 Global Challenge · score 1.000 · 같은 회차")])
-    v.run_scene("05-arrive-n07-prize-tbd", 18, "7 / 9", "세 번째 순간 — 상금이 미정이면 묻고 멈춘다",
+    v.run_scene("05-arrive-n07-prize-tbd", 18, "7 / 10", "세 번째 순간 — 상금이 미정이면 묻고 멈춘다",
                 extra=[("warn", "질문: 상금이 확정되면 다시 볼까요?")])
-    v.run_scene("06-change-n07-prize-confirmed", 22, "8 / 9", "그리고 공고가 개정되면 — 바뀐 것만 보고 판단을 바꾼다",
+    v.run_scene("06-change-n07-prize-confirmed", 22, "8 / 10", "그리고 공고가 개정되면 — 바뀐 것만 보고 판단을 바꾼다",
                 extra=[("warn", "diff: prize  TBD → 대상 50만 원 / 크레딧 $1,000"),
                        ("ok", "material=True → 재판단 → ACTION → 승인 → 발송·일정")])
-    v.run_scene("02-arrive-n03-reject", 15, "9 / 9", "승인을 거절하면 — 초안만 남고 아무것도 나가지 않는다",
+    v.run_scene("02-arrive-n03-reject", 15, "9 / 10", "승인을 거절하면 — 초안만 남고 아무것도 나가지 않는다",
                 extra=[("no", "approval=rejected · committed.json 없음")])
     v.verify_scene()
 

@@ -210,7 +210,7 @@ def build(out_path: Path) -> None:
                  ["입력 — 이벤트 하나 이상", "notice_arrived / notice_changed / check_tick 세 종류(로컬 재생)"],
                  ["판단 — Deep Agents + 읽기 도구", "create_deep_agent + 읽기 도구 6개(원문·판 비교·규칙·이력·여력·목록)"],
                  ["결과 — 바로 쓸 수 있는 결과", "지원서 초안·체크리스트·메일 초안·일정 제안 4종"],
-                 ["통제 — 개입 이유 없으면 아무것도 안 함", "SILENCE면 도구 0~5회로 끝, 결과물 0개. 외부 행동은 승인 후"],
+                 ["통제 — 개입 이유 없으면 아무것도 안 함", "SILENCE면 도구 0~6회로 끝, 결과물 0개. 외부 행동은 승인 후"],
                  ["기록 — 입력·근거·도구·행동", "trace.jsonl + decision.json + record.json, LangSmith 연동"]],
                 [58 * mm, doc.width - 58 * mm]),
           PageBreak()]
