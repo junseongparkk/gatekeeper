@@ -153,7 +153,11 @@ def build(notice: Notice, profile: dict[str, Any], verdict: dict[str, Any],
     for name, content in written.items():
         path = folder / name
         path.write_text(content, encoding="utf-8")
-        paths[name] = str(path)
+        # 실행 기록에는 저장소 기준 상대 경로만 남긴다(환경 경로 노출 방지)
+        try:
+            paths[name] = str(path.relative_to(config.ROOT))
+        except ValueError:
+            paths[name] = name
     return paths
 
 

@@ -50,7 +50,7 @@
       "args": {
         "notice_id": "n03-moduidea-2027"
       },
-      "result": "{\n  \"notice_id\": \"n03-moduidea-2027\",\n  \"files\": {\n    \"지원서-초안.md\": \"/workspace/documents/공모전-2026-12-신규654/02-소스/gatekeeper/runs/outbox/n03-moduidea-2027/지원서-초안.md\",\n    \"체크리스트.md\": \"/workspace/documents/공모전-2026-12-신규654/02-소스/gatekeeper/runs/outbox/n03-moduidea-2027/체크리스트.md\",\n    \"제출-메일.txt\": \"/workspace/documents/공모전-2026-12-신규654/02-소스/gatekeeper/runs/outbox/n03-moduidea-2027/제출-메일.txt\",\n    \"일정-제안.json\": \"/workspace/documents/공모전-2026-12-신규654/02-소스/gatekeeper/runs/outbox/n03-moduidea-2027/일정-제안.json\"\n  }\n}",
+      "result": "{\n  \"notice_id\": \"n03-moduidea-2027\",\n  \"files\": {\n    \"지원서-초안.md\": \"runs/outbox/n03-moduidea-2027/지원서-초안.md\",\n    \"체크리스트.md\": \"runs/outbox/n03-moduidea-2027/체크리스트.md\",\n    \"제출-메일.txt\": \"runs/outbox/n03-moduidea-2027/제출-메일.txt\",\n    \"일정-제안.json\": \"runs/outbox/n03-moduidea-2027/일정-제안.json\"\n  }\n}",
       "at": "2026-12-17T11:00:00+09:00"
     },
     {
