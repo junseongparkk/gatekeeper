@@ -1,0 +1,84 @@
+{
+  "run_id": "07-change-n03-contact-only",
+  "profile": "data/profile.json",
+  "event": "[event] kind=notice_changed notice=n03-moduidea-2027 path=data/notices/n03-moduidea-2027/latest.md",
+  "notice": "n03-moduidea-2027",
+  "version": null,
+  "started_at": "2026-12-17T11:00:00+09:00",
+  "model": "offline-policy",
+  "tool_calls": [
+    {
+      "seq": 1,
+      "tool": "diff_notice",
+      "args": {
+        "notice_id": "n03-moduidea-2027"
+      },
+      "result": "{\n  \"notice_id\": \"n03-moduidea-2027\",\n  \"from\": \"v1\",\n  \"to\": \"v2\",\n  \"changes\": [\n    {\n      \"field\": \"contact\",\n      \"label\": \"문의처\",\n      \"before\": \"{\\\"email\\\": \\\"moduidea@example.kr\\\", \\\"phone\\\": \\\"02-000-0000\\\"}\",\n      \"after\": \"{\\\"email\\\": \\\"moduidea@example.kr\\\", \\\"phone\\\": \\\"02-555-1234\\\"}\",\n      \"material\": false,\n      \"quote\": null\n    }\n  ],\n  \"material\": false\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 2,
+      "tool": "read_notice",
+      "args": {
+        "notice_id": "n03-moduidea-2027",
+        "version": ""
+      },
+      "result": "{\n  \"notice\": {\n    \"id\": \"n03-moduidea-2027\",\n    \"title\": \"생활 속 불편 개선 지원사업 2027\",\n    \"organizer\": \"한국생활지원원 · 마을지원단\",\n    \"version\": \"v2\",\n    \"source_url\": \"https://moduidea.example.kr/2027\",\n    \"verified_at\": \"2026-12-17T18:05:00+09:00\",\n    \"aggregator_only\": false\n  },\n  \"versions\": [\n    \"v1\",\n    \"v2\"\n  ],\n  \"body\": \"# 생활 속 불편 개선 지원사업 2027\\n\\n## 개요\\n일상의 불편을 해결하는 동네 아이디어를 국민 누구나 낼 수 있는 지원사업. 신청서와 스케치만으로 접수할 수 있다.\\n\\n## 참가 자격\\n- **누구나** 참가할 수 있습니다. 나이·학적·거주지 제한이 없습니다.\\n- 개인 또는 팀으로 참가할 수 있으며, 1인 신청은 별도 팀 구성 없이 가능합니다.\\n- 참가비: 무료\\n\\n## 제출물\\n- 사업 설명서 3쪽 이내 (A4)\\n- 스케치 또는 도면 1장\\n\\n## 포상\\n- 대상 1건: 1,000만 원\\n- 최우수 3건: 각 300만 원\\n- 우수 10건: 각 50만 원\\n\\n## 일정\\n- 참가 접수: 2026-12-20 ~ 2027-01-30 18:00 (KST)\\n- 1차 발표: 2027-02-13\\n- 결과 안내: 2027-02-27\\n\\n## 문의\\n- moduidea@example.kr / 02-555-1234\\n\"\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 3,
+      "tool": "check_rules",
+      "args": {
+        "notice_id": "n03-moduidea-2027"
+      },
+      "result": "{\n  \"decision\": \"ACTION\",\n  \"reasons\": [],\n  \"facts\": {\n    \"deadline\": \"2027-01-30T18:00:00+09:00\",\n    \"deadline_line\": \"- 참가 접수: 2026-12-20 ~ 2027-01-30 18:00 (KST)\",\n    \"eligibility_class\": \"open\",\n    \"prize\": \"- 대상 1건: 1,000만 원 / - 최우수 3건: 각 300만 원 / - 우수 10건: 각 50만 원\",\n    \"hours_left\": 1063.0,\n    \"slots\": {\n      \"used\": 2,\n      \"total\": 4\n    },\n    \"checked_at\": \"2026-12-17T11:00:00+09:00\"\n  }\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 4,
+      "tool": "check_history",
+      "args": {
+        "notice_id": "n03-moduidea-2027"
+      },
+      "result": "{\n  \"notice_id\": \"n03-moduidea-2027\",\n  \"closest\": {\n    \"entry_id\": \"no-95\",\n    \"title\": \"마포구 주거비 지원사업 2027\",\n    \"status\": \"신청 완료\",\n    \"score\": 0.316,\n    \"same_edition\": true,\n    \"is_duplicate\": false,\n    \"note\": \"같은 회차\"\n  },\n  \"is_duplicate\": false\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 5,
+      "tool": "check_capacity",
+      "args": {
+        "notice_id": "n03-moduidea-2027"
+      },
+      "result": "{\n  \"notice_id\": \"n03-moduidea-2027\",\n  \"now\": \"2026-12-17T11:00:00+09:00\",\n  \"deadline\": \"2027-01-30T18:00+09:00\",\n  \"deadline_quote\": \"- 참가 접수: 2026-12-20 ~ 2027-01-30 18:00 (KST)\",\n  \"hours_left\": 1063.0,\n  \"calendar_window\": [\n    {\n      \"date\": \"2026-12-17\",\n      \"time\": \"10:00\",\n      \"title\": \"생활 안내문·우편물 확인\",\n      \"hours\": 1\n    },\n    {\n      \"date\": \"2026-12-17\",\n      \"time\": \"15:00\",\n      \"title\": \"디자인 작업\",\n      \"hours\": 3\n    },\n    {\n      \"date\": \"2026-12-18\",\n      \"time\": \"09:30\",\n      \"title\": \"병원 예약 (비대면)\",\n      \"hours\": 2\n    },\n    {\n      \"date\": \"2026-12-19\",\n      \"time\": \"13:00\",\n      \"title\": \"주말 집중 작업\",\n      \"hours\": 5\n    },\n    {\n      \"date\": \"2026-12-20\",\n      \"time\": \"13:00\",\n      \"title\": \"주말 집중 작업\",\n      \"hours\": 5\n    },\n    {\n      \"date\": \"2026-12-21\",\n      \"time\": \"20:00\",\n      \"title\": \"신청 마감\",\n      \"hours\": 0\n    },\n    {\n      \"date\": \"2026-12-24\",\n      \"time\": \"10:00\",\n      \"title\": \"결과 발표\",\n      \"hours\": 0\n    }\n  ],\n  \"slots\": {\n    \"used\": 2,\n    \"total\": 4\n  },\n  \"capacity_note\": \"하루 실작업 가능 시간은 약 5시간, 동시 진행 슬롯은 4개다.\"\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 6,
+      "tool": "record_decision",
+      "args": {
+        "notice_id": "n03-moduidea-2027",
+        "decision": "SILENCE",
+        "reason": "v1 → v2 판에서 바뀐 것은 문의처뿐이고 자격·마감·지원금·제출물이 그대로라 개입할 이유가 없다",
+        "evidence_quote": "- 참가 접수: 2026-12-20 ~ 2027-01-30 18:00 (KST)"
+      },
+      "result": "{\n  \"status\": \"VERIFIED\",\n  \"decision\": \"SILENCE\",\n  \"requested_decision\": \"SILENCE\",\n  \"reason\": \"v1 → v2 판에서 바뀐 것은 문의처뿐이고 자격·마감·지원금·제출물이 그대로라 개입할 이유가 없다\",\n  \"evidence_quote\": \"- 참가 접수: 2026-12-20 ~ 2027-01-30 18:00 (KST)\",\n  \"evidence_line\": 21,\n  \"notice_id\": \"n03-moduidea-2027\",\n  \"recorded_at\": \"2026-12-17T11:00:00+09:00\"\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    }
+  ],
+  "tool_count": 6,
+  "decision": {
+    "status": "VERIFIED",
+    "decision": "SILENCE",
+    "requested_decision": "SILENCE",
+    "reason": "v1 → v2 판에서 바뀐 것은 문의처뿐이고 자격·마감·지원금·제출물이 그대로라 개입할 이유가 없다",
+    "evidence_quote": "- 참가 접수: 2026-12-20 ~ 2027-01-30 18:00 (KST)",
+    "evidence_line": 21,
+    "notice_id": "n03-moduidea-2027",
+    "recorded_at": "2026-12-17T11:00:00+09:00"
+  },
+  "approval": "none",
+  "approval_requests": [],
+  "final_message": "조용히 넘김 — v1 → v2 판에서 바뀐 것은 문의처뿐이고 자격·마감·지원금·제출물이 그대로라 개입할 이유가 없다 (근거: “- 참가 접수: 2026-12-20 ~ 2027-01-30 18:00 (KST)”) 아무것도 만들지 않았습니다.",
+  "outputs": []
+}

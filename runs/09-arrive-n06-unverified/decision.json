@@ -1,0 +1,10 @@
+{
+  "status": "VERIFIED",
+  "decision": "HOLD",
+  "requested_decision": "HOLD",
+  "reason": "공식 원문이 확인되지 않은 안내문은 진행하지 않는다",
+  "evidence_quote": "> 출처: 생활정보 집계 사이트 목록. 주최 기관 공식 안내 페이지는 확인되지 않았습니다.",
+  "evidence_line": 3,
+  "notice_id": "n06-kwater",
+  "recorded_at": "2026-12-17T11:00:00+09:00"
+}

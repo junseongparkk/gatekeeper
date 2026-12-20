@@ -1,0 +1,30 @@
+{
+  "name": "김하늘",
+  "name_en": "Haneul Kim",
+  "born": "1997-03-14",
+  "status": "graduated",
+  "graduated_at": "2019-02-22",
+  "school": "홍익대학교",
+  "major": "시각디자인과",
+  "residence": "서울 마포구 성산동",
+  "contact": {
+    "email": "haneul.kim@example.com",
+    "phone_masked": "010-****-0417"
+  },
+  "goals": [
+    "생활비 아끼는 환급금·지원금을 놓치지 않고 챙기기"
+  ],
+  "preferences": {
+    "free_only": false,
+    "min_prize_krw": 300000,
+    "team_allowed": false,
+    "live_presentation_allowed": false,
+    "domestic_first": true,
+    "max_hours_per_work": 12
+  },
+  "capacity": {
+    "parallel_slots": 4,
+    "active_works": []
+  },
+  "note": "개인화 시험용 프로필 — 유료 참가도 허용하는 사람(free_only=false). 같은 안내문 n09-fee의 판단이 SILENCE에서 ACTION으로 바뀐다."
+}

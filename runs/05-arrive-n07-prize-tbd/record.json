@@ -1,0 +1,75 @@
+{
+  "run_id": "05-arrive-n07-prize-tbd",
+  "profile": "data/profile.json",
+  "event": "[event] kind=notice_arrived notice=n07-langchain version=v1 path=data/notices/n07-langchain/v1.md",
+  "notice": "n07-langchain",
+  "version": "v1",
+  "started_at": "2026-12-17T11:00:00+09:00",
+  "model": "offline-policy",
+  "tool_calls": [
+    {
+      "seq": 1,
+      "tool": "read_notice",
+      "args": {
+        "notice_id": "n07-langchain",
+        "version": "v1"
+      },
+      "result": "{\n  \"notice\": {\n    \"id\": \"n07-langchain\",\n    \"title\": \"2027 주택관리비 절감 지원금 안내\",\n    \"organizer\": \"한국주거생활지원원 · 마포구 생활지원과\",\n    \"version\": \"v1\",\n    \"source_url\": \"https://housing-support.example.kr/manage-fee-2027\",\n    \"verified_at\": \"2026-12-17T11:35:00+09:00\",\n    \"aggregator_only\": false\n  },\n  \"versions\": [\n    \"v1\",\n    \"v2\"\n  ],\n  \"body\": \"# 2027 주택관리비 절감 지원금 안내\\n\\n## 개요\\n아파트·주택의 관리비 절감 방안을 상담하고 절감액을 지원하는 사업.\\n서류 심사와 현장 확인만으로 선정한다.\\n\\n## 참가 자격\\n- 관심 있는 **누구나** 신청할 수 있습니다. 개인·가구 모두 가능하며 1인 신청에 제한이 없습니다.\\n- 참가비: 무료\\n\\n## 제출 서류\\n- 최근 3개월 관리비 고지서\\n- 신청 사유서 1쪽\\n\\n## 포상\\n- 지원금: **TBD** (확정되는 대로 안내)\\n\\n## 일정\\n- 제출 마감: 2026-12-21 20:00 (KST)\\n- 결과 발표: 2026-12-24\\n\\n## 문의\\n- help@housing-support.example.kr\\n\"\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 2,
+      "tool": "check_rules",
+      "args": {
+        "notice_id": "n07-langchain"
+      },
+      "result": "{\n  \"decision\": \"HOLD\",\n  \"reasons\": [\n    {\n      \"id\": \"prize\",\n      \"label\": \"지원금·보상\",\n      \"verdict\": \"MISSING\",\n      \"decision\": \"HOLD\",\n      \"quote\": \"- 지원금: **TBD** (확정되는 대로 안내)\",\n      \"why\": \"지원금이 미정이라 기대값 판단이 서지 않는다\"\n    }\n  ],\n  \"facts\": {\n    \"deadline\": \"2026-12-21T20:00:00+09:00\",\n    \"deadline_line\": \"- 제출 마감: 2026-12-21 20:00 (KST)\",\n    \"eligibility_class\": \"open\",\n    \"hours_left\": 105.0,\n    \"slots\": {\n      \"used\": 2,\n      \"total\": 4\n    },\n    \"checked_at\": \"2026-12-17T11:00:00+09:00\"\n  }\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 3,
+      "tool": "check_history",
+      "args": {
+        "notice_id": "n07-langchain"
+      },
+      "result": "{\n  \"notice_id\": \"n07-langchain\",\n  \"closest\": {\n    \"entry_id\": \"no-96\",\n    \"title\": \"마포구 생활민원 순회상담 (2027년 1월)\",\n    \"status\": \"신청 완료\",\n    \"score\": 0.16,\n    \"same_edition\": false,\n    \"is_duplicate\": false,\n    \"note\": \"같은 시리즈의 다른 회차 (2027-01 → 2027)\"\n  },\n  \"is_duplicate\": false\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 4,
+      "tool": "check_capacity",
+      "args": {
+        "notice_id": "n07-langchain"
+      },
+      "result": "{\n  \"notice_id\": \"n07-langchain\",\n  \"now\": \"2026-12-17T11:00:00+09:00\",\n  \"deadline\": \"2026-12-21T20:00+09:00\",\n  \"deadline_quote\": \"- 제출 마감: 2026-12-21 20:00 (KST)\",\n  \"hours_left\": 105.0,\n  \"calendar_window\": [\n    {\n      \"date\": \"2026-12-17\",\n      \"time\": \"10:00\",\n      \"title\": \"생활 안내문·우편물 확인\",\n      \"hours\": 1\n    },\n    {\n      \"date\": \"2026-12-17\",\n      \"time\": \"15:00\",\n      \"title\": \"디자인 작업\",\n      \"hours\": 3\n    },\n    {\n      \"date\": \"2026-12-18\",\n      \"time\": \"09:30\",\n      \"title\": \"병원 예약 (비대면)\",\n      \"hours\": 2\n    },\n    {\n      \"date\": \"2026-12-19\",\n      \"time\": \"13:00\",\n      \"title\": \"주말 집중 작업\",\n      \"hours\": 5\n    },\n    {\n      \"date\": \"2026-12-20\",\n      \"time\": \"13:00\",\n      \"title\": \"주말 집중 작업\",\n      \"hours\": 5\n    },\n    {\n      \"date\": \"2026-12-21\",\n      \"time\": \"20:00\",\n      \"title\": \"신청 마감\",\n      \"hours\": 0\n    }\n  ],\n  \"slots\": {\n    \"used\": 2,\n    \"total\": 4\n  },\n  \"capacity_note\": \"하루 실작업 가능 시간은 약 5시간, 동시 진행 슬롯은 4개다.\"\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 5,
+      "tool": "record_decision",
+      "args": {
+        "notice_id": "n07-langchain",
+        "decision": "HOLD",
+        "reason": "지원금이 미정이라 기대값 판단이 서지 않는다",
+        "evidence_quote": "- 지원금: **TBD** (확정되는 대로 안내)"
+      },
+      "result": "{\n  \"status\": \"VERIFIED\",\n  \"decision\": \"HOLD\",\n  \"requested_decision\": \"HOLD\",\n  \"reason\": \"지원금이 미정이라 기대값 판단이 서지 않는다\",\n  \"evidence_quote\": \"- 지원금: **TBD** (확정되는 대로 안내)\",\n  \"evidence_line\": 16,\n  \"notice_id\": \"n07-langchain\",\n  \"recorded_at\": \"2026-12-17T11:00:00+09:00\"\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    }
+  ],
+  "tool_count": 5,
+  "decision": {
+    "status": "VERIFIED",
+    "decision": "HOLD",
+    "requested_decision": "HOLD",
+    "reason": "지원금이 미정이라 기대값 판단이 서지 않는다",
+    "evidence_quote": "- 지원금: **TBD** (확정되는 대로 안내)",
+    "evidence_line": 16,
+    "notice_id": "n07-langchain",
+    "recorded_at": "2026-12-17T11:00:00+09:00"
+  },
+  "approval": "none",
+  "approval_requests": [],
+  "final_message": "보류 — 지원금이 미정이라 기대값 판단이 서지 않는다 (근거: “- 지원금: **TBD** (확정되는 대로 안내)”)\n\n질문: 지원금이 확정되면 다시 볼까요? 확정 전에는 만들지 않겠습니다.",
+  "outputs": []
+}

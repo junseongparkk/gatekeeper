@@ -1,0 +1,11 @@
+{
+  "actions": [
+    {
+      "kind": "submit_and_schedule",
+      "summary": "신청 메일 초안 발송 + 마감 전 작업 블록 2건을 일정에 등록",
+      "committed_at": "2026-12-17T11:00:00+09:00",
+      "run_id": "06-change-n07-prize-confirmed",
+      "mode": "sandbox"
+    }
+  ]
+}

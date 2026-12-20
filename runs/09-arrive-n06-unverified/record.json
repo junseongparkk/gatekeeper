@@ -1,0 +1,75 @@
+{
+  "run_id": "09-arrive-n06-unverified",
+  "profile": "data/profile.json",
+  "event": "[event] kind=notice_arrived notice=n06-kwater path=data/notices/n06-kwater/latest.md",
+  "notice": "n06-kwater",
+  "version": null,
+  "started_at": "2026-12-17T11:00:00+09:00",
+  "model": "offline-policy",
+  "tool_calls": [
+    {
+      "seq": 1,
+      "tool": "read_notice",
+      "args": {
+        "notice_id": "n06-kwater",
+        "version": ""
+      },
+      "result": "{\n  \"notice\": {\n    \"id\": \"n06-kwater\",\n    \"title\": \"생활용품 재활용 지원사업 안내\",\n    \"organizer\": \"한국재활용협회 (집계 사이트 표기)\",\n    \"version\": \"v1\",\n    \"source_url\": \"https://living-info-aggregator.example/list/recycling-support\",\n    \"verified_at\": null,\n    \"aggregator_only\": true\n  },\n  \"versions\": [\n    \"v1\"\n  ],\n  \"body\": \"# 생활용품 재활용 지원사업 안내\\n\\n> 출처: 생활정보 집계 사이트 목록. 주최 기관 공식 안내 페이지는 확인되지 않았습니다.\\n\\n## 개요\\n생활용품 재활용 지원사업을 모집한다는 안내가 목록에 올라와 있다.\\n\\n## 참가 자격\\n- 누구나 참가할 수 있습니다.\\n\\n## 포상\\n- 대상 5,000,000원\\n\\n## 일정\\n- 제출 마감: 2027-01-26 18:00 (KST)\\n\\n## 문의\\n- (목록에 없음)\\n\"\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 2,
+      "tool": "check_rules",
+      "args": {
+        "notice_id": "n06-kwater"
+      },
+      "result": "{\n  \"decision\": \"HOLD\",\n  \"reasons\": [\n    {\n      \"id\": \"official_source\",\n      \"label\": \"주최 공식 원문\",\n      \"verdict\": \"MISSING\",\n      \"decision\": \"HOLD\",\n      \"quote\": \"> 출처: 생활정보 집계 사이트 목록. 주최 기관 공식 안내 페이지는 확인되지 않았습니다.\",\n      \"why\": \"공식 원문이 확인되지 않은 안내문은 진행하지 않는다\"\n    }\n  ],\n  \"facts\": {\n    \"deadline\": \"2027-01-26T18:00:00+09:00\",\n    \"deadline_line\": \"- 제출 마감: 2027-01-26 18:00 (KST)\",\n    \"eligibility_class\": \"open\",\n    \"prize\": \"- 대상 5,000,000원\",\n    \"hours_left\": 967.0,\n    \"slots\": {\n      \"used\": 2,\n      \"total\": 4\n    },\n    \"checked_at\": \"2026-12-17T11:00:00+09:00\"\n  }\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 3,
+      "tool": "check_history",
+      "args": {
+        "notice_id": "n06-kwater"
+      },
+      "result": "{\n  \"notice_id\": \"n06-kwater\",\n  \"closest\": {\n    \"entry_id\": \"no-95\",\n    \"title\": \"마포구 주거비 지원사업 2027\",\n    \"status\": \"신청 완료\",\n    \"score\": 0.143,\n    \"same_edition\": true,\n    \"is_duplicate\": false,\n    \"note\": \"같은 회차\"\n  },\n  \"is_duplicate\": false\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 4,
+      "tool": "check_capacity",
+      "args": {
+        "notice_id": "n06-kwater"
+      },
+      "result": "{\n  \"notice_id\": \"n06-kwater\",\n  \"now\": \"2026-12-17T11:00:00+09:00\",\n  \"deadline\": \"2027-01-26T18:00+09:00\",\n  \"deadline_quote\": \"- 제출 마감: 2027-01-26 18:00 (KST)\",\n  \"hours_left\": 967.0,\n  \"calendar_window\": [\n    {\n      \"date\": \"2026-12-17\",\n      \"time\": \"10:00\",\n      \"title\": \"생활 안내문·우편물 확인\",\n      \"hours\": 1\n    },\n    {\n      \"date\": \"2026-12-17\",\n      \"time\": \"15:00\",\n      \"title\": \"디자인 작업\",\n      \"hours\": 3\n    },\n    {\n      \"date\": \"2026-12-18\",\n      \"time\": \"09:30\",\n      \"title\": \"병원 예약 (비대면)\",\n      \"hours\": 2\n    },\n    {\n      \"date\": \"2026-12-19\",\n      \"time\": \"13:00\",\n      \"title\": \"주말 집중 작업\",\n      \"hours\": 5\n    },\n    {\n      \"date\": \"2026-12-20\",\n      \"time\": \"13:00\",\n      \"title\": \"주말 집중 작업\",\n      \"hours\": 5\n    },\n    {\n      \"date\": \"2026-12-21\",\n      \"time\": \"20:00\",\n      \"title\": \"신청 마감\",\n      \"hours\": 0\n    },\n    {\n      \"date\": \"2026-12-24\",\n      \"time\": \"10:00\",\n      \"title\": \"결과 발표\",\n      \"hours\": 0\n    }\n  ],\n  \"slots\": {\n    \"used\": 2,\n    \"total\": 4\n  },\n  \"capacity_note\": \"하루 실작업 가능 시간은 약 5시간, 동시 진행 슬롯은 4개다.\"\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 5,
+      "tool": "record_decision",
+      "args": {
+        "notice_id": "n06-kwater",
+        "decision": "HOLD",
+        "reason": "공식 원문이 확인되지 않은 안내문은 진행하지 않는다",
+        "evidence_quote": "> 출처: 생활정보 집계 사이트 목록. 주최 기관 공식 안내 페이지는 확인되지 않았습니다."
+      },
+      "result": "{\n  \"status\": \"VERIFIED\",\n  \"decision\": \"HOLD\",\n  \"requested_decision\": \"HOLD\",\n  \"reason\": \"공식 원문이 확인되지 않은 안내문은 진행하지 않는다\",\n  \"evidence_quote\": \"> 출처: 생활정보 집계 사이트 목록. 주최 기관 공식 안내 페이지는 확인되지 않았습니다.\",\n  \"evidence_line\": 3,\n  \"notice_id\": \"n06-kwater\",\n  \"recorded_at\": \"2026-12-17T11:00:00+09:00\"\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    }
+  ],
+  "tool_count": 5,
+  "decision": {
+    "status": "VERIFIED",
+    "decision": "HOLD",
+    "requested_decision": "HOLD",
+    "reason": "공식 원문이 확인되지 않은 안내문은 진행하지 않는다",
+    "evidence_quote": "> 출처: 생활정보 집계 사이트 목록. 주최 기관 공식 안내 페이지는 확인되지 않았습니다.",
+    "evidence_line": 3,
+    "notice_id": "n06-kwater",
+    "recorded_at": "2026-12-17T11:00:00+09:00"
+  },
+  "approval": "none",
+  "approval_requests": [],
+  "final_message": "보류 — 공식 원문이 확인되지 않은 안내문은 진행하지 않는다 (근거: “> 출처: 생활정보 집계 사이트 목록. 주최 기관 공식 안내 페이지는 확인되지 않았습니다.”)\n\n질문: 주최 공식 안내 링크를 하나 받을 수 있을까요?",
+  "outputs": []
+}

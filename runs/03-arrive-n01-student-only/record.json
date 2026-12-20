@@ -1,0 +1,75 @@
+{
+  "run_id": "03-arrive-n01-student-only",
+  "profile": "data/profile.json",
+  "event": "[event] kind=notice_arrived notice=n01-hetic path=data/notices/n01-hetic/latest.md",
+  "notice": "n01-hetic",
+  "version": null,
+  "started_at": "2026-12-17T11:00:00+09:00",
+  "model": "offline-policy",
+  "tool_calls": [
+    {
+      "seq": 1,
+      "tool": "read_notice",
+      "args": {
+        "notice_id": "n01-hetic",
+        "version": ""
+      },
+      "result": "{\n  \"notice\": {\n    \"id\": \"n01-hetic\",\n    \"title\": \"2027 대학생 생활개선 서포터즈\",\n    \"organizer\": \"한국청년생활지원재단\",\n    \"version\": \"v1\",\n    \"source_url\": \"https://youthlife.example.kr/supporters-2027\",\n    \"verified_at\": \"2026-12-13T22:10:00+09:00\",\n    \"aggregator_only\": false\n  },\n  \"versions\": [\n    \"v1\"\n  ],\n  \"body\": \"# 2027 대학생 생활개선 서포터즈\\n\\n## 개요\\n대학생이 학교와 동네의 생활 불편을 찾아 개선안을 제안하는 서포터즈. 활동비와 수료증을 지급한다.\\n\\n## 참가 자격\\n- **재학생 전용**: 2027년 2월 기준 학부·대학원 **재학생만** 참가할 수 있습니다.\\n- 휴학생·졸업예정자는 참가할 수 없습니다.\\n- 팀은 2~4인으로 구성합니다.\\n\\n## 제출 서류\\n- 활동 계획서 1쪽\\n- 자기소개 1쪽\\n\\n## 포상\\n- 최우수 1팀: 5,000,000원\\n- 우수 2팀: 각 2,000,000원\\n\\n## 일정\\n- 제출 마감: 2027-02-10 23:59 (KST)\\n- 발표: 2027-02-24\\n\\n## 문의\\n- supporters@youthlife.example.kr\\n\"\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 2,
+      "tool": "check_rules",
+      "args": {
+        "notice_id": "n01-hetic"
+      },
+      "result": "{\n  \"decision\": \"SILENCE\",\n  \"reasons\": [\n    {\n      \"id\": \"students_only\",\n      \"label\": \"학생·재학생 전용\",\n      \"verdict\": \"HIT\",\n      \"decision\": \"SILENCE\",\n      \"quote\": \"- **재학생 전용**: 2027년 2월 기준 학부·대학원 **재학생만** 참가할 수 있습니다.\",\n      \"why\": \"2019년 졸업 — 학생 신분이 아니다\"\n    }\n  ],\n  \"facts\": {\n    \"deadline\": \"2027-02-10T23:59:00+09:00\",\n    \"deadline_line\": \"- 제출 마감: 2027-02-10 23:59 (KST)\",\n    \"eligibility_class\": \"students_only\",\n    \"prize\": \"- 최우수 1팀: 5,000,000원 / - 우수 2팀: 각 2,000,000원\",\n    \"hours_left\": 1332.98,\n    \"slots\": {\n      \"used\": 2,\n      \"total\": 4\n    },\n    \"checked_at\": \"2026-12-17T11:00:00+09:00\"\n  }\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 3,
+      "tool": "check_history",
+      "args": {
+        "notice_id": "n01-hetic"
+      },
+      "result": "{\n  \"notice_id\": \"n01-hetic\",\n  \"closest\": {\n    \"entry_id\": \"no-88\",\n    \"title\": \"화이트샌즈 글로벌 서포터즈\",\n    \"status\": \"신청 완료\",\n    \"score\": 0.111,\n    \"same_edition\": true,\n    \"is_duplicate\": false,\n    \"note\": \"같은 회차\"\n  },\n  \"is_duplicate\": false\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 4,
+      "tool": "check_capacity",
+      "args": {
+        "notice_id": "n01-hetic"
+      },
+      "result": "{\n  \"notice_id\": \"n01-hetic\",\n  \"now\": \"2026-12-17T11:00:00+09:00\",\n  \"deadline\": \"2027-02-10T23:59+09:00\",\n  \"deadline_quote\": \"- 제출 마감: 2027-02-10 23:59 (KST)\",\n  \"hours_left\": 1332.98,\n  \"calendar_window\": [\n    {\n      \"date\": \"2026-12-17\",\n      \"time\": \"10:00\",\n      \"title\": \"생활 안내문·우편물 확인\",\n      \"hours\": 1\n    },\n    {\n      \"date\": \"2026-12-17\",\n      \"time\": \"15:00\",\n      \"title\": \"디자인 작업\",\n      \"hours\": 3\n    },\n    {\n      \"date\": \"2026-12-18\",\n      \"time\": \"09:30\",\n      \"title\": \"병원 예약 (비대면)\",\n      \"hours\": 2\n    },\n    {\n      \"date\": \"2026-12-19\",\n      \"time\": \"13:00\",\n      \"title\": \"주말 집중 작업\",\n      \"hours\": 5\n    },\n    {\n      \"date\": \"2026-12-20\",\n      \"time\": \"13:00\",\n      \"title\": \"주말 집중 작업\",\n      \"hours\": 5\n    },\n    {\n      \"date\": \"2026-12-21\",\n      \"time\": \"20:00\",\n      \"title\": \"신청 마감\",\n      \"hours\": 0\n    },\n    {\n      \"date\": \"2026-12-24\",\n      \"time\": \"10:00\",\n      \"title\": \"결과 발표\",\n      \"hours\": 0\n    }\n  ],\n  \"slots\": {\n    \"used\": 2,\n    \"total\": 4\n  },\n  \"capacity_note\": \"하루 실작업 가능 시간은 약 5시간, 동시 진행 슬롯은 4개다.\"\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    },
+    {
+      "seq": 5,
+      "tool": "record_decision",
+      "args": {
+        "notice_id": "n01-hetic",
+        "decision": "SILENCE",
+        "reason": "2019년 졸업 — 학생 신분이 아니다",
+        "evidence_quote": "- **재학생 전용**: 2027년 2월 기준 학부·대학원 **재학생만** 참가할 수 있습니다."
+      },
+      "result": "{\n  \"status\": \"VERIFIED\",\n  \"decision\": \"SILENCE\",\n  \"requested_decision\": \"SILENCE\",\n  \"reason\": \"2019년 졸업 — 학생 신분이 아니다\",\n  \"evidence_quote\": \"- **재학생 전용**: 2027년 2월 기준 학부·대학원 **재학생만** 참가할 수 있습니다.\",\n  \"evidence_line\": 7,\n  \"notice_id\": \"n01-hetic\",\n  \"recorded_at\": \"2026-12-17T11:00:00+09:00\"\n}",
+      "at": "2026-12-17T11:00:00+09:00"
+    }
+  ],
+  "tool_count": 5,
+  "decision": {
+    "status": "VERIFIED",
+    "decision": "SILENCE",
+    "requested_decision": "SILENCE",
+    "reason": "2019년 졸업 — 학생 신분이 아니다",
+    "evidence_quote": "- **재학생 전용**: 2027년 2월 기준 학부·대학원 **재학생만** 참가할 수 있습니다.",
+    "evidence_line": 7,
+    "notice_id": "n01-hetic",
+    "recorded_at": "2026-12-17T11:00:00+09:00"
+  },
+  "approval": "none",
+  "approval_requests": [],
+  "final_message": "조용히 넘김 — 2019년 졸업 — 학생 신분이 아니다 (근거: “- **재학생 전용**: 2027년 2월 기준 학부·대학원 **재학생만** 참가할 수 있습니다.”) 아무것도 만들지 않았습니다.",
+  "outputs": []
+}

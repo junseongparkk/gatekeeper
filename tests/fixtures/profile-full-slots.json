@@ -1,0 +1,33 @@
+{
+  "note": "개인화 시험용 프로필 — 동시 진행 슬롯 2개가 모두 차 있다. 새 안내문은 HOLD로 내려가야 한다.",
+  "name": "김하늘",
+  "name_en": "Haneul Kim",
+  "born": "1997-03-14",
+  "status": "graduated",
+  "graduated_at": "2019-02-22",
+  "school": "홍익대학교",
+  "major": "시각디자인과",
+  "residence": "서울 마포구 성산동",
+  "contact": {
+    "email": "haneul.kim@example.com",
+    "phone_masked": "010-****-0417"
+  },
+  "goals": [
+    "생활비 아끼는 환급금·지원금을 놓치지 않고 챙기기"
+  ],
+  "preferences": {
+    "free_only": true,
+    "min_prize_krw": 300000,
+    "team_allowed": false,
+    "live_presentation_allowed": false,
+    "domestic_first": true,
+    "max_hours_per_work": 12
+  },
+  "capacity": {
+    "parallel_slots": 2,
+    "active_works": [
+      "생활비 절약 체크리스트",
+      "동네 서포터즈 활동"
+    ]
+  }
+}

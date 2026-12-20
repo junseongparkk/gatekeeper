@@ -1,0 +1,10 @@
+{
+  "status": "VERIFIED",
+  "decision": "HOLD",
+  "requested_decision": "HOLD",
+  "reason": "지원금이 미정이라 기대값 판단이 서지 않는다",
+  "evidence_quote": "- 지원금: **TBD** (확정되는 대로 안내)",
+  "evidence_line": 16,
+  "notice_id": "n07-langchain",
+  "recorded_at": "2026-12-17T11:00:00+09:00"
+}
