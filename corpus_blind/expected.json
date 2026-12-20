@@ -1,0 +1,65 @@
+{
+  "_설명": "블라인드(홀드아웃) 코퍼스 6건. v3를 설계할 때 한 번도 쓰지 않은 실제 공고문 원문에서 사람이 읽고 적은 정답표다. null은 원문에 없거나 채점하지 않음.",
+  "notices": {
+    "bidpro-479": {
+      "deadline_date": "2026-06-19",
+      "deadline_time": "18:00",
+      "deadline_evidence": "접수기간 : 2026. 3. 20.(금) 9시 ~ 2026. 6. 19.(금) 18시",
+      "prize_known": true,
+      "prize_max_krw": 1200000,
+      "prize_evidence": "7. 시상 내용 : 8팀, 400만 원 / 제품 및 서비스 개발 대상(1팀) 120만원",
+      "eligibility": "open",
+      "eligibility_evidence": "참가자격 : 대한민국 국민 누구나 (개인 또는 팀)"
+    },
+    "moduidea-127": {
+      "deadline_date": "2026-04-15",
+      "deadline_time": "18:00",
+      "deadline_evidence": "◇ 접수 기간 : ’26. 1. 8.(목) ∼ ’26. 4. 15.(수) 18시",
+      "prize_known": true,
+      "prize_max_krw": null,
+      "prize_evidence": "- (상금)금상 1,000만원, 은상 500만원, 동상 300만원 지급",
+      "eligibility": "open",
+      "eligibility_evidence": "◇ 참가 대상 : 아이디어를 보유한 대한민국 국민 누구나",
+      "prize_note": "원문에 본선 우수포상(금상 1,000만원)과 별도 선정인 왕중왕전 1등 1억원이 함께 적혀 있어 '최대 개별 포상' 해석이 갈린다 → 채점 제외. v3·v4 모두 1억원(100,000,000)을 반환."
+    },
+    "ycu-386": {
+      "deadline_date": "2026-12-25",
+      "deadline_time": null,
+      "deadline_evidence": "접수기간: 2026. 12. 4.(금) ~ 12. 25.(금)",
+      "prize_known": true,
+      "prize_max_krw": 2000000,
+      "prize_evidence": "*대상(1점): 상금 200만 원",
+      "eligibility": "open",
+      "eligibility_evidence": "참여대상: 전 국민 누구나 *1인(팀)당 1작품"
+    },
+    "busan-475": {
+      "deadline_date": "2026-09-18",
+      "deadline_time": "17:00",
+      "deadline_evidence": "참가신청: 2026.6.25(목) 09:00 ~ 9.18(금) 17:00",
+      "prize_known": true,
+      "prize_max_krw": 3000000,
+      "prize_evidence": "최우수상: 분야1 - 부산광역시장상 300만원",
+      "eligibility": "open",
+      "eligibility_evidence": "참가대상: 데이터 활용에 관심 있는 국민 누구나 (1~4인 팀)"
+    },
+    "fintech-500": {
+      "deadline_date": "2026-10-08",
+      "deadline_time": "16:00",
+      "deadline_evidence": "□ 공모기간: 2026. 8. 3.(월) ∼ 10. 8.(목) 16시까지",
+      "prize_known": true,
+      "prize_max_krw": 20000000,
+      "prize_evidence": "대상 1 2,000만원 금융위원장상",
+      "eligibility": "open",
+      "eligibility_evidence": "① 핀테크 관련 아이디어를 가진 사람은 누구나"
+    },
+    "mofarang-135": {
+      "deadline_date": "2026-01-26",
+      "deadline_time": null,
+      "deadline_evidence": "📅 모집 기간: 2026년 1월 12일(월) ~ 1월 26일(월)",
+      "prize_known": false,
+      "prize_max_krw": null,
+      "eligibility": "open",
+      "eligibility_evidence": "외교에 대한 열정만 있다면 누구나 환영이에요! 전공은 상관없답니다."
+    }
+  }
+}

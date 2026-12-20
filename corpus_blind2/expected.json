@@ -1,0 +1,69 @@
+{
+  "_설명": "블라인드2 코퍼스 6건 — v4·v5를 설계할 때 한 번도 쓰지 않은 실제 공고문(2026-12-19 수집)에서 사람이 원문을 읽고 적은 정답표. null은 원문에 없거나 채점하지 않음.",
+  "notices": {
+    "jb-76": {
+      "deadline_date": "2027-01-20",
+      "deadline_time": null,
+      "deadline_evidence": "· 작품접수마감 : 2027. 1. 20(수)",
+      "prize_known": true,
+      "prize_max_krw": 3000000,
+      "prize_evidence": "대 상(1팀) 보건복지부장관 상장 및 상금 3,000,000원",
+      "eligibility": "open",
+      "eligibility_evidence": "제한없음(개인 혹은 팀으로 참가 가능)"
+    },
+    "hs-263": {
+      "deadline_date": "2026-12-31",
+      "deadline_time": null,
+      "deadline_evidence": "공고 및 접수 : 2026.07.21.(화) ~ 12.31.(목)",
+      "prize_known": true,
+      "prize_max_krw": 500000,
+      "prize_evidence": "최우수상(1팀) - 50만원",
+      "eligibility": "open",
+      "eligibility_evidence": "■ 대상: 일반인 & 재학생(개인⋅팀 모두 가능)",
+      "note": "전화번호 02-2204-8075의 02-22가 날짜로 읽히면 마감 후보가 둘로 갈라진다(v4 실패)."
+    },
+    "elec-520": {
+      "deadline_date": "2026-12-31",
+      "deadline_time": null,
+      "deadline_evidence": "참가 신청 폼으로 결과물을 제출합니다. 마감: 2026년 12월 31일, 결과 발표: 2027년 1월 15일.",
+      "prize_known": true,
+      "prize_max_krw": null,
+      "prize_evidence": "현금 상금: $1,000 (1등)",
+      "eligibility": null,
+      "eligibility_evidence": "참가 자격, 제출 방식, 심사 기준은 참가자 가이드(공식 규칙)에 공지되어 있습니다.",
+      "note": "상금은 달러만 있어 원화 최대액은 채점 제외. 자격은 이 페이지가 아니라 참가자 가이드에 있어 판단 불가(→ HOLD가 맞다)."
+    },
+    "tipa-58": {
+      "deadline_date": "2026-12-24",
+      "deadline_time": "12:00",
+      "deadline_evidence": "o (접수 기간) 2026. 12. 4.(금) ~ 12. 24.(목) 12:00까지",
+      "prize_known": true,
+      "prize_max_krw": 7000000,
+      "prize_evidence": "대상 / 실사 영상 / 1점 / 700만원 / 700만원 (점당 시상금 700만원)",
+      "eligibility": "open",
+      "eligibility_evidence": "o (응모 대상) 대한민국 국민 누구나(개인 또는 3인 이내 팀)",
+      "note": "표의 '점당 시상금'과 '시상금 총액' 열을 구분해야 한다 — 최대 개별 상금은 700만원(v4는 총액 1,200만원을 셌다)."
+    },
+    "hanui-78": {
+      "deadline_date": "2026-12-18",
+      "deadline_time": "18:00",
+      "deadline_evidence": "응모기간 : 2026. 12.7(월) 09:00 ~ 12.18 (금) 18:00",
+      "prize_known": true,
+      "prize_max_krw": 3000000,
+      "prize_evidence": "대상 1작품 경기도의회의장상 및 상금 300만원",
+      "eligibility": "open",
+      "eligibility_evidence": "대한민국 국민 개인 및 팀(4명이내)으로 참가 가능"
+    },
+    "incheon-487": {
+      "deadline_date": "2026-06-12",
+      "deadline_time": "18:00",
+      "deadline_evidence": "□ 접수기간: 2026. 4. 20.(월) ~ 6. 12.(금) 18:00까지 제출분에 한함",
+      "prize_known": true,
+      "prize_max_krw": null,
+      "prize_evidence": "부문 표 '시상금(만원)' 열: 대상 800 / 최우수상 450 (원 단위 표기가 아니라 채점 제외)",
+      "eligibility": "open",
+      "eligibility_evidence": "□ 참가자격: 대한민국 국민 누구나(개인 또는 5인 이내 팀)",
+      "note": "이미 지난 공고(2026-06-12 마감) — deadline_passed SILENCE 사례."
+    }
+  }
+}

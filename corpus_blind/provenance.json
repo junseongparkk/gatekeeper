@@ -1,0 +1,68 @@
+{
+  "bidpro-479": {
+    "title": "2026 공공조달데이터·AI 활용 창업경진대회",
+    "organizer": "조달청",
+    "source_url": "https://www.pps.go.kr/ (2026 공공조달데이터·AI 활용 창업경진대회 공고문, 공고문 전문)",
+    "verified_at": "2026-03-20T10:00:00+09:00",
+    "sources": [
+      "공식 공고문 원문 전사"
+    ],
+    "body_sha256": "72e131043787892e480aaa9fdb7285f8fddf10bcedbc8114a932463095168858",
+    "bytes": 5774
+  },
+  "moduidea-127": {
+    "title": "제1회 모두의 아이디어",
+    "organizer": "지식재산처",
+    "source_url": "https://www.kipo.go.kr/ (지식재산처공고 제2026-4호 「제1회 모두의 아이디어」 공고 전문)",
+    "verified_at": "2026-01-08T10:00:00+09:00",
+    "sources": [
+      "공식 공고문 원문 전사"
+    ],
+    "body_sha256": "317df3a785dd1a451c447fa0946dcb4c324dd48d15217f591204aec87e450958",
+    "bytes": 12936
+  },
+  "ycu-386": {
+    "title": "짧게 찍고 길게 남기자! YCU 숏폼 공모전",
+    "organizer": "영진사이버대학교",
+    "source_url": "https://www.ycc.ac.kr/ (YCU 숏폼 공모전 공모 안내 전문)",
+    "verified_at": "2026-12-04T10:00:00+09:00",
+    "sources": [
+      "공식 공고문 원문 전사"
+    ],
+    "body_sha256": "1eca635d5982cc6ca28042164d09740c4e1c664b20918ab576eb66bb4c71cb6f",
+    "bytes": 3982
+  },
+  "busan-475": {
+    "title": "2026년 Big Data 활용 대회",
+    "organizer": "부산광역시·부산테크노파크 부산 빅데이터혁신센터",
+    "source_url": "https://www.dxchallenge.co.kr/ (2026 빅데이터활용대회 페이지 전문)",
+    "verified_at": "2026-06-25T10:00:00+09:00",
+    "sources": [
+      "공식 공고문 원문 전사"
+    ],
+    "body_sha256": "cca3e3fdaba4e9ef1d4b32768c7f344229694e55b87637be486b2dd3a496be39",
+    "bytes": 5932
+  },
+  "fintech-500": {
+    "title": "제9회 핀테크 아이디어 공모전",
+    "organizer": "금융위원회·한국핀테크지원센터",
+    "source_url": "https://fintech.or.kr/ (「제9회 핀테크 아이디어 공모전」 모집 공고 4쪽)",
+    "verified_at": "2026-08-03T10:00:00+09:00",
+    "sources": [
+      "공식 공고문 원문 전사"
+    ],
+    "body_sha256": "7414fee8b6cb86a4bb5d1dbfcca958bd8e91c40842bc1cba4feba468096eb9db",
+    "bytes": 5495
+  },
+  "mofarang-135": {
+    "title": "28기 외교부 서포터스 모파랑 모집",
+    "organizer": "외교부",
+    "source_url": "https://www.mofa.go.kr/ (28기 외교부 서포터스 모파랑 모집 공고 본문)",
+    "verified_at": "2026-01-12T10:00:00+09:00",
+    "sources": [
+      "공식 공고문 원문 전사"
+    ],
+    "body_sha256": "81645baa8188f56c62966aad4e3e4eab74fb9c9ca00130cfbd3535309cc0e866",
+    "bytes": 3510
+  }
+}

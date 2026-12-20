@@ -1,0 +1,68 @@
+{
+  "jb-76": {
+    "title": "제59회 대한구강보건협회 작품 공모전 (2026 구강보건 작품 공모전)",
+    "organizer": "대한구강보건협회",
+    "source_url": "https://www.dental.or.kr/bbs/board.php?bo_table=board1&wr_id=231",
+    "verified_at": "2026-10-22T10:00:00+09:00",
+    "sources": [
+      "공식 공고문 원문 전사"
+    ],
+    "body_sha256": "d02ce48a62c89c13733bf74541afd15362410a3a96b506d1fd7f775ed9abfbdb",
+    "bytes": 5314
+  },
+  "hs-263": {
+    "title": "'나를 지키는 1분, 디지털 호신술 챌린지' 공모전",
+    "organizer": "세종사이버대학교 정보보호학과",
+    "source_url": "https://www.sejong.ac.kr/ (공모전 공고·신청폼 전문)",
+    "verified_at": "2026-07-21T10:00:00+09:00",
+    "sources": [
+      "공식 공고문 원문 전사"
+    ],
+    "body_sha256": "ed5c427f24fb6fcd03f27a2d625754cea28e324cd3c454333e27cdf9dd580702",
+    "bytes": 5657
+  },
+  "elec-520": {
+    "title": "18–21대 대선 데이터 분석 컴피티션 (Electoral Insights Hub)",
+    "organizer": "Electoral Insights Hub",
+    "source_url": "https://www.dxchallenge.co.kr/ 부근 공모 페이지 (컴피티션 안내 KR 전문)",
+    "verified_at": "2026-12-13T10:00:00+09:00",
+    "sources": [
+      "공식 공고문 원문 전사"
+    ],
+    "body_sha256": "eafcae3b9eb550211c05cacccdee0a5e85fb95b2f5478f9f7a04cdb1bc31c41c",
+    "bytes": 4998
+  },
+  "tipa-58": {
+    "title": "2026 지역 중소기업 숏폼 영상 공모전 『우리 지역 알짜 챔피언』",
+    "organizer": "중소벤처기업부·중소기업기술정보진흥원·한국전파진흥협회",
+    "source_url": "https://www.tipa.or.kr/ (공고문 전문)",
+    "verified_at": "2026-12-04T10:00:00+09:00",
+    "sources": [
+      "공식 공고문 원문 전사"
+    ],
+    "body_sha256": "094054ae3f41449fb8a530a210bf296778c27de150ebe70aa37c9d1dd9eb0381",
+    "bytes": 9307
+  },
+  "hanui-78": {
+    "title": "2026 경기도한의사회 한의약 콘텐츠 공모전",
+    "organizer": "경기도한의사회",
+    "source_url": "https://www.ggakom.org/bbs/board.php?bo_table=health01&wr_id=27",
+    "verified_at": "2026-08-25T10:00:00+09:00",
+    "sources": [
+      "공식 공고문 원문 전사"
+    ],
+    "body_sha256": "d2321c6e2dcd509a60b6baec6a21550aca3788f4476917ac9e868f11a308de0b",
+    "bytes": 4531
+  },
+  "incheon-487": {
+    "title": "2026년 제12회 인천광역시 공공데이터·AI 활용 창업경진대회",
+    "organizer": "인천광역시",
+    "source_url": "https://www.incheon.go.kr/ (공고 제2026-971호 공고문 전문)",
+    "verified_at": "2026-04-21T10:00:00+09:00",
+    "sources": [
+      "공식 공고문 원문 전사"
+    ],
+    "body_sha256": "c15af83131f7f2dfd8bd84b02a867acbf19bc5d1bafb7f1e61633575f955d4a5",
+    "bytes": 16991
+  }
+}
