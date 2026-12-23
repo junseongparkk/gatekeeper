@@ -1,7 +1,7 @@
 # Gatekeeper — 생활 안내문을 대신 읽고, 내가 할 일만 남기는 퍼스널 비서
 
 > 2026 LangChain Personal Agent Hackathon 출품작 · LangChain **Deep Agents** 기반 · **v5.2 (2026-12-20)**
-> **Junseong Park · B.B.A. in Digital Management, Korea University (Class of 2026)**
+> **Junseong Park · B.B.A. in Digital Management, Korea University (August 2026)**
 > 2022390635@korea.ac.kr · GitHub [@junseongparkk](https://github.com/junseongparkk)
 
 **한 줄 소개**: 생활 행정·지원금·환급·서포터즈·체험단·예약·구독 안내문이 폴더에 도착하면, 원문을 읽고
