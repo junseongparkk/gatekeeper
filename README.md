@@ -2,7 +2,7 @@
 
 > 2026 LangChain Personal Agent Hackathon 출품작 · LangChain **Deep Agents** 기반 · **v5.2 (2026-12-20)**
 > **Junseong Park · B.B.A. in Digital Management, Korea University (August 2026)**
-> 2022390635@korea.ac.kr · GitHub [@junseongparkk](https://github.com/junseongparkk)
+> junseongparkcom@gmail.com · GitHub [@junseongparkk](https://github.com/junseongparkk)
 
 **한 줄 소개**: 생활 행정·지원금·환급·서포터즈·체험단·예약·구독 안내문이 폴더에 도착하면, 원문을 읽고
 사용자의 하드 규칙과 과거 신청 이력에 대조해 **조용히 넘길지 / 물어볼지 / 바로 준비할지**를 스스로 정하고,
